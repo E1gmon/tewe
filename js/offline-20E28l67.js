@@ -1,0 +1,1 @@
+import{_ as e}from"./fallback.vue_vue_type_script_setup_true_lang-B6wKNyc_.js";import{f as o,l as a,o as n,u as t}from"../jse/index-index-8ThnQkwt.js";import"./bootstrap-5tge6Ezz.js";import"./rotate-cw-BSRNHPR_.js";const p=o({name:"FallbackOfflineDemo",__name:"offline",setup(f){return(r,s)=>(n(),a(t(e),{status:"offline"}))}});export{p as default};

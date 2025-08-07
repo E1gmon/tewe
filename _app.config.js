@@ -1,0 +1,1 @@
+window._ADM_ADMIN_PRO_APP_CONF_={"VITE_GLOB_API_URL":"https://localhost/api"};Object.freeze(window._ADM_ADMIN_PRO_APP_CONF_);Object.defineProperty(window,"_ADM_ADMIN_PRO_APP_CONF_",{configurable:false,writable:false,});
